@@ -124,43 +124,10 @@ const Home = () => {
             )}
 
             {/* Top Navigation / Header */}
-            {/* <nav className='top-nav'>
-                <div className='nav-brand'>
-                    <div className='brand-icon'>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                            <polyline points="14 2 14 8 20 8"></polyline>
-                            <line x1="16" y1="13" x2="8" y2="13"></line>
-                            <line x1="16" y1="17" x2="8" y2="17"></line>
-                        </svg>
-                    </div>
-                    <span className='brand-title'>Resume<span className='brand-accent'>Analyzer</span></span>
-                </div>
 
-                <div className='user-actions'>
-                    <button type="button" className='nav-link-btn' onClick={() => navigate('/jobs')}>
-                        Job Finder
-                    </button>
-                    <AIUsageSummary usage={usage} />
-                    {user && (
-                        <div className='user-chip'>
-                            <span className='user-avatar'>{user.name ? user.name.charAt(0).toUpperCase() : 'U'}</span>
-                            <span className='user-name'>{user.name || user.email}</span>
-                        </div>
-                    )}
-                    <button onClick={handleLogout} className='logout-btn' title='Sign Out'>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
-                            <polyline points="16 17 21 12 16 7"></polyline>
-                            <line x1="21" y1="12" x2="9" y2="12"></line>
-                        </svg>
-                        Logout
-                    </button>
-                </div>
-            </nav> */}
             <nav className="top-nav">
             {/* Brand Logo */}
-            <div className="nav-brand" onClick={() => window.location.href = '/'}>
+            <div className="nav-brand" onClick={() => navigate('/')}>
                 <div className="brand-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -183,7 +150,7 @@ const Home = () => {
 
             {/* Navigation Actions (Collapses on Mobile) */}
             <div className={`user-actions ${isMenuOpen ? 'is-open' : ''}`}>
-                <button type="button" className="nav-link-btn" onClick={() => {/* navigate('/jobs'); setIsMenuOpen(false); */}}>
+                <button type="button" className="nav-link-btn" onClick={() => { navigate('/jobs'); setIsMenuOpen(false); }}>
                     Job Finder
                 </button>
                 
